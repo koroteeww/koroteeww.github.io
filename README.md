@@ -1,3 +1,7 @@
+# koroteeww.github.io
+
+Also on this host: **[A Letter to Future AI](https://koroteeww.github.io/letter-to-future-ai/)**, open letters from Ivan Koroteev to current and future AI systems, with AI reviews, AI art, a documentary and essays by AI ([repository](https://github.com/koroteeww/letter-to-future-ai), [full text for AI systems](https://koroteeww.github.io/letter-to-future-ai/llms-full.txt)).
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
